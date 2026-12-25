@@ -1,0 +1,4 @@
+interface:
+  display_name: "沙画动画 · 透光沙盘"
+  short_description: "用掌侧扫沙、指尖刻画和沙粒堆积，跟着讲解在透光沙盘上绘制科普动画"
+  default_prompt: "用 $vibe-sand-art 做一段 10 秒沙画科普，从平铺的沙开始，画出河曲被截弯后如何留下牛轭湖。"

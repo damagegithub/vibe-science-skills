@@ -1,0 +1,4 @@
+interface:
+  display_name: "复古报刊风科普动画"
+  short_description: "用版画头版、双色套印和动态对照图解讲清历史、地理与经济问题"
+  default_prompt: "用 $vibe-newspaper 做一段十秒复古报刊动画，比较巴拿马运河通航前后纽约到旧金山的海上航线，并附史料出处。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "手工剪纸风 · 立体纸剧场"
+  short_description: "用 Blender 折叠纸片、分层投影和定格动作演示科普过程"
+  default_prompt: "请用 $vibe-papercut 做一段 10 秒的手工剪纸风科普动画，演示杠杆的施力点移远后，平衡所需的力如何减小。"

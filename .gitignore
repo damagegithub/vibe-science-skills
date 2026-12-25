@@ -1,0 +1,15 @@
+node_modules/
+.work/
+output/
+__pycache__/
+*.pyc
+.env
+.env.*
+.DS_Store
+*.blend1
+skills/*/scripts/frames/
+skills/*/scripts/probe/
+skills/*/scripts/*.png
+skills/*/scripts/*.blend
+skills/*/scripts/*.json
+skills/*/scripts/*.mp4

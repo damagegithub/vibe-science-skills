@@ -1,0 +1,4 @@
+interface:
+  display_name: "蒸汽朋克 · 黄铜机械剖面"
+  short_description: "在 Blender 中搭建古铜机械剖面，验证传动、金属反光和换向稳定性"
+  default_prompt: "请用 $vibe-steampunk 演示偏心轮怎样驱动往复泵，做出古铜泵体、可见的阀门和连续运动的剖面。"
